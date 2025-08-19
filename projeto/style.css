@@ -10,8 +10,8 @@ body{
     border: 0%;
 }
 img{
-    height: 179px;
-    width: 320px;
+    height: 170px;
+    width: 310px;
     border-radius: 10px; 
     border: 5px solid rgb(247, 247, 247); 
     margin-left: 10px;
@@ -81,14 +81,14 @@ h5{
     margin-left: 30px;
 }
 .noticia_principal{
-    background: rgb(54, 54, 54);
+    background: linear-gradient( rgb(0, 0, 0),rgb(27, 27, 27));
     display: flex;
     justify-content: flex-start;
 }
 .noticia_principal img{
     border-color: rgb(54, 54, 54);
-    height: 400px;
-    width: 660px;
+    height: 380px;
+    width: 640px;
     border: 2%;
 }
 div{
@@ -109,8 +109,8 @@ div p{
     margin-left: 10px;
 }
 .teste img{
-    height: 260px;
-    width: 433px;
+    height: 245px;
+    width: 420px;
 }
 figure{
     display: flex;
@@ -156,7 +156,7 @@ h3{
    
 }
 .Xbox{
-    background: linear-gradient(rgb(17, 143, 0),rgb(10, 58, 0));
+    background: linear-gradient(rgb(17, 143, 0),rgb(17, 102, 0));
     height: 30px;
     width: 50px;
      display: flex;
@@ -167,7 +167,7 @@ h3{
     border-radius: 10px; 
 }
 .Nintendo{
-    background: linear-gradient(rgb(192, 0, 0),rgb(83, 0, 0));
+    background: linear-gradient(rgb(192, 0, 0),rgb(124, 0, 0));
     height: 30px;
     width: 75px;
      display: flex;
@@ -178,7 +178,7 @@ h3{
     border-radius: 10px; 
 }
 .pc{
-    background: linear-gradient(rgb(85, 85, 85),rgb(37, 37, 37));
+    background: linear-gradient(rgb(44, 44, 44),rgb(87, 87, 87));
     height: 30px;
     width: 90px;
      display: flex;
